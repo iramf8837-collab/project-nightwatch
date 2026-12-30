@@ -1,0 +1,11 @@
+Hostname: FIN-WS-047
+IP: 10.10.4.47
+OS: Windows 10 Pro (22H2)
+User: m.rehman (Finance)
+Department: Finance
+Last Boot: 2026-11-14 18:30:00
+Notes: Workstation. SMB (445) open - unusual for a workstation.
+       Port 8080 was open during traffic capture (Python HTTP server).
+       Closed at scan time (server not running).
+       User reported "PC slow since yesterday."
+       

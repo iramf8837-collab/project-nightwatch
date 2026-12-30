@@ -1,0 +1,5 @@
+timestamp,host,source,alert,severity,details
+2026-11-15 03:47:25,FIN-WS-047,IDS,Periodic HTTP beacon detected,HIGH,"6 requests to 203.0.113.88 within 6 minutes, interval ~62s, base64 payload"
+2026-11-15 03:49:30,FIN-WS-047,IDS,Base64-encoded URI parameter,MEDIUM,d= parameter contains base64 data
+2026-11-15 03:47:14,FIN-WS-047,AUTH,RDP login from unusual source,MEDIUM,m.rehman RDP from 10.10.4.99
+2026-11-15 04:12:00,SIEM,CORRELATION,Ticket IR-2026-0147 opened,HIGH,Analyst A. Siddiqui

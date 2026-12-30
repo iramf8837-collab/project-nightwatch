@@ -1,0 +1,5 @@
+type,value,context
+NOTE,No malicious IOCs identified,Scenario B is a false positive
+VENDOR_IP,198.51.100.25,Known vendor - Acme Backup Solutions (see vendor-list.csv)
+HOST,OPS-SRV-012,Backup server (legitimate)
+USER,svc_backup,Service account (expected behavior)

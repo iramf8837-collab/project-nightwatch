@@ -1,0 +1,6 @@
+timestamp,host,user,event,result,details
+2026-11-15 02:50:00,OPS-SRV-012,svc_backup,LOGIN,SUCCESS,Service account (cron)
+2026-11-15 02:55:00,OPS-SRV-012,svc_backup,SCHEDULED_TASK,SUCCESS,Backup job start
+2026-11-15 03:00:00,OPS-SRV-012,svc_backup,LOGIN,SUCCESS,Cron-triggered session
+2026-11-15 03:12:00,OPS-SRV-012,svc_backup,LOGOUT,SUCCESS,Backup job complete
+2026-11-15 07:30:00,OPS-SRV-012,admin.jkhan,LOGIN,SUCCESS,SSH from 10.10.4.50

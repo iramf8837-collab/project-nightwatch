@@ -1,0 +1,9 @@
+timestamp,host,category,message,severity
+2026-11-15 02:55:00,OPS-SRV-012,Service,cron started backup job (svc_backup),INFO
+2026-11-15 02:56:12,OPS-SRV-012,Process,acme-backup-client started (PID 2210),INFO
+2026-11-15 03:00:05,OPS-SRV-012,Network,Outbound connection to 198.51.100.25:8443,INFO
+2026-11-15 03:00:07,OPS-SRV-012,Network,"POST /api/backup (backup_id=BK-20261115-01, size=1048576)",INFO
+2026-11-15 03:05:08,OPS-SRV-012,Network,"POST /api/backup (backup_id=BK-20261115-02, size=1048576)",INFO
+2026-11-15 03:10:09,OPS-SRV-012,Network,"POST /api/backup (backup_id=BK-20261115-03, size=1048576)",INFO
+2026-11-15 03:11:00,OPS-SRV-012,Process,acme-backup-client exited (PID 2210),INFO
+2026-11-15 03:12:00,OPS-SRV-012,Service,cron backup job completed,INFO

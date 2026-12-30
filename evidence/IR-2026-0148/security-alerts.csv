@@ -1,0 +1,5 @@
+timestamp,host,source,alert,severity,details
+2026-11-15 03:01:10,OPS-SRV-012,IDS,Large outbound POST detected,MEDIUM,"POST to 198.51.100.25:8443, size ~1MB"
+2026-11-15 03:06:10,OPS-SRV-012,IDS,Repeated outbound POST,MEDIUM,"Second POST to same destination, 300s interval"
+2026-11-15 03:11:15,OPS-SRV-012,IDS,Repeated outbound POST,MEDIUM,"Third POST to same destination, 300s interval"
+2026-11-15 04:30:00,SIEM,CORRELATION,Ticket IR-2026-0148 opened,MEDIUM,Analyst A. Siddiqui

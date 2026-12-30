@@ -1,0 +1,4 @@
+﻿03:47:22|ALERT|IDS|C2 beacon detected|FIN-WS-047 -> 203.0.113.88 | b64=d2hvYW1p | cmd=whoami
+03:47:14|WARN|AUTH|Suspicious RDP login|m.rehman from 10.10.4.99
+03:00:07|INFO|BACKUP|Backup POST received|OPS-SRV-012 -> 198.51.100.25 | BK-20261115-01 | Acme Backup (legitimate)
+03:48:24|ALERT|IDS|C2 beacon detected|FIN-WS-047 -> 203.0.113.88 | b64=Y2F0IC9ldGMvcGFzc3dk | cmd=cat /etc/passwd

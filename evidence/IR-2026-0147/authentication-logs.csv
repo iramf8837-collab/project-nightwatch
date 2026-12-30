@@ -1,0 +1,8 @@
+timestamp,host,user,event,result,details
+2026-11-15 03:00:12,FIN-WS-047,SYSTEM,LOGIN,SUCCESS,Local console
+2026-11-15 03:15:44,FIN-WS-047,m.rehman,LOGIN,SUCCESS,Local console
+2026-11-15 03:30:00,FIN-WS-047,SYSTEM,SCHEDULED_TASK,SUCCESS,Windows Update check
+2026-11-15 03:45:00,FIN-WS-047,m.rehman,LOGIN,FAILURE,Wrong password (attempt 1/3)
+2026-11-15 03:47:02,FIN-WS-047,m.rehman,LOGIN,FAILURE,Wrong password (attempt 2/3)
+2026-11-15 03:47:14,FIN-WS-047,m.rehman,LOGIN,SUCCESS,Remote desktop from 10.10.4.99
+2026-11-15 04:20:00,FIN-WS-047,m.rehman,LOGOUT,SUCCESS,RDP session ended

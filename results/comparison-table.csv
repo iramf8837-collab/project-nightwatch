@@ -1,0 +1,11 @@
+signal,scenario_a,scenario_b
+Method,GET,POST
+URI,/api/v1/status?d=<base64>,/api/backup
+Interval,~62s (jittered 60-64s),Exactly 300s
+Payload encoding,Base64 (obfuscated),Plaintext JSON
+Decoded content,"whoami, cat /etc/passwd, curl upload","{""backup_id"":""BK-..."",""status"":""ok""}"
+Destination IP,203.0.113.88 (not in vendor list),198.51.100.25 (Acme Backup - in vendor list)
+Source host type,Workstation (FIN-WS-047),Server (OPS-SRV-012)
+User,"m.rehman (human, asleep at 03:47)","svc_backup (service account, expected)"
+Nmap finding,SMB (445) open on workstation - unusual,Standard server ports - normal
+Verdict,TRUE POSITIVE - C2 beaconing,FALSE POSITIVE - legitimate backup

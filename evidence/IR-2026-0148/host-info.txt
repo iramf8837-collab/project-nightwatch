@@ -1,0 +1,12 @@
+Hostname: OPS-SRV-012
+IP: 10.10.4.12
+OS: Ubuntu Server 22.04 LTS
+User: svc_backup (service account)
+Department: Operations
+Last Boot: 2026-11-01 02:00:00
+Notes: Backup server. Runs Acme Backup client.
+       Outbound to 198.51.100.25 every 300s is expected.
+       Port 8443 was open during traffic capture (backup API).
+       Closed at scan time.
+       Service account svc_backup is documented for this role.
+       

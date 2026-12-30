@@ -1,0 +1,4 @@
+vendor_name,ip_range,purpose,contact
+Acme Backup Solutions,198.51.100.0/24,Offsite backup,ops@acmebackup.example
+Karachi ISP,203.0.113.0/24,Internet transit,netops@karachiisp.example
+Internal DNS,10.10.4.53,Internal DNS,it@mezanlogistics.example
